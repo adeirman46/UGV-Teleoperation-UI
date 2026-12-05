@@ -14,3 +14,7 @@
 .cxx
 local.properties
 .kotlin
+
+# Qt desktop app (run-qt-dgx-spark.sh)
+qt/.venv/
+__pycache__/
